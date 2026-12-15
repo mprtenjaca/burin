@@ -16,8 +16,6 @@
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
 </p>
 
-<p align="center"><a href="README.hr.md">🇭🇷 Detaljne bilješke na hrvatskom</a></p>
-
 ---
 
 ## What is Burin?
